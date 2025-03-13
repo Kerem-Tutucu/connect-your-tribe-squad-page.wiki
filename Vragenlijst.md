@@ -18,32 +18,32 @@
 
 10.Ik heb gebruik gemaakt van eenrequest parameter om specifieke data te ladem: 0.
  
-11.Ik kan uitleggen wat Liquid doet en waarom het nodig is om met Express.js een website te maken: Liquid is een template languae die je helpt om html dynamtisch te maken.
+11.Ik kan uitleggen wat Liquid doet en waarom het nodig is om met Express.js een website te maken: Liquid is een template languae die je helpt om html dynamtisch te maken. 2
 
-12.Ik weet hoe ik data naar Liquid verstuur om dit te gebruiken bij het renderen van een pagina: Sturen naar de liquid template met res.render. 
+12.Ik weet hoe ik data naar Liquid verstuur om dit te gebruiken bij het renderen van een pagina: Sturen naar de liquid template met res.render. 2
 
-13.Ik weet hoe ik Liquid filters toe kan passenen waar ik kan vinden hoe die werken:
+13.Ik weet hoe ik Liquid filters toe kan passenen waar ik kan vinden hoe die werken: 2
 
-14.Ik heb een nieuweroute gemaakt en nieuwedata meegegeven aan eenLiquid view: 
+14.Ik heb een nieuweroute gemaakt en nieuwedata meegegeven aan een Liquid view: 3
 
-15.Ik weet waar eenforeach loop voor gebruikt wordt en pashet toe in eenLiquid view omHTML te renderen:
+15.Ik weet waar eenforeach loop voor gebruikt wordt en pashet toe in eenLiquid view omHTML te renderen: 2
 
-16.Ik kan in Liquid een controle maken waarmee de avatar niet getoond wordt als deze niet in whois.fdnd.nl is ingevuld:
+16.Ik kan in Liquid een controle maken waarmee de avatar niet getoond wordt als deze niet in whois.fdnd.nl is ingevuld: 1
 
-17.Ik heb een strategie voor debuggen in Liquid:
+17.Ik heb een strategie voor debuggen in Liquid: 1
  
-18.Ik kandata fetchen uit een REST API: 
+18.Ik kan data fetchen uit een REST API: 2
 
-19.Ik snap het verschil tussen HTTP requestsvan demethodesGETenPOST:
+19.Ik snap het verschil tussen HTTP requestsvan demethodesGETenPOST: 1
 
-20.Ik kandata uit eenREST API filteren ofsorteren: 
+20.Ik kan data uit eenREST API filteren of sorteren: 2
 
-21.Ik snap wat hetasynckeyworddoet inJavaScriptcode:
+21.Ik snap wat hetasynckeyworddoet inJavaScriptcode: 1
 
-22.Ik weetwat het doel is van eentry/catch block en kanhet gebruiken bijhet parsenvan JSON:
+22.Ik weet wat het doel is van eentry/catch block en kan het gebruiken bijhet parsenvan JSON: 2
  
-23.Ik begrijphet verschil tussenclient-side JavaScript enserver-side JavaScript en wanneer ik welkehet handigst inkan zetten:
+23.Ik begrijp het verschil tussenclient-side JavaScript enserver-side JavaScript en wanneer ik welkehet handigst inkan zetten: 1
 
-24.Ik kan formulierdata die is ge-POSTopslaan ineen variabele op de server en gebruiken bijhet renderenvan een pagina:
+24.Ik kan formulierdata die is ge-POSTopslaan ineen variabele op de server en gebruiken bijhet renderenvan een pagina: 1
 
-25.Ik kan formulierdata die is ge-POST door middelvan een POST of PATCHHTTP request opslaan in de REST API
+25.Ik kan formulierdata die is ge-POST door middelvan een POST of PATCHHTTP request opslaan in de REST API 2
